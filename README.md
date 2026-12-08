@@ -1,6 +1,12 @@
 # EMILY C PEREZ ANGEL
 ## _Full Stack Web Development Master's student_ 
 
+<a href="https://emilyperezangel.github.io/spa-beauty-header/">
+  <kbd>
+<img width="200" src="https://github.com/user-attachments/assets/98bb8849-663c-483e-949e-9d51a0d7e340" />
+    </kbd>
+  <a/>
+
 <a href="https://emilyperezangel.github.io/elearning-landing-page/">
   <kbd>
 <img height="200" src="https://github.com/user-attachments/assets/2d2b3be4-5438-4f77-a9c8-c26c52619887" />
