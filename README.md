@@ -3,7 +3,7 @@
 
 <a href="https://emilyperezangel.github.io/spa-beauty-header/">
   <kbd>
-<img width="200" src="https://github.com/user-attachments/assets/98bb8849-663c-483e-949e-9d51a0d7e340" />
+<img height="200" src="https://github.com/user-attachments/assets/98bb8849-663c-483e-949e-9d51a0d7e340" />
     </kbd>
   <a/>
 
